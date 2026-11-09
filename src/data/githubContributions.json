@@ -1,42 +1,7 @@
 {
   "username": "Taksh254",
-  "totalContributions": 167,
+  "totalContributions": 147,
   "days": [
-    {
-      "date": "2025-11-02",
-      "level": 0,
-      "tooltip": "No contributions on November 2nd."
-    },
-    {
-      "date": "2025-11-03",
-      "level": 0,
-      "tooltip": "No contributions on November 3rd."
-    },
-    {
-      "date": "2025-11-04",
-      "level": 0,
-      "tooltip": "No contributions on November 4th."
-    },
-    {
-      "date": "2025-11-05",
-      "level": 0,
-      "tooltip": "No contributions on November 5th."
-    },
-    {
-      "date": "2025-11-06",
-      "level": 0,
-      "tooltip": "No contributions on November 6th."
-    },
-    {
-      "date": "2025-11-07",
-      "level": 0,
-      "tooltip": "No contributions on November 7th."
-    },
-    {
-      "date": "2025-11-08",
-      "level": 0,
-      "tooltip": "No contributions on November 8th."
-    },
     {
       "date": "2025-11-09",
       "level": 0,
@@ -1624,18 +1589,18 @@
     },
     {
       "date": "2026-09-22",
-      "level": 1,
-      "tooltip": "1 contribution on September 22nd."
+      "level": 0,
+      "tooltip": "No contributions on September 22nd."
     },
     {
       "date": "2026-09-23",
-      "level": 1,
-      "tooltip": "1 contribution on September 23rd."
+      "level": 0,
+      "tooltip": "No contributions on September 23rd."
     },
     {
       "date": "2026-09-24",
-      "level": 1,
-      "tooltip": "1 contribution on September 24th."
+      "level": 0,
+      "tooltip": "No contributions on September 24th."
     },
     {
       "date": "2026-09-25",
@@ -1644,33 +1609,33 @@
     },
     {
       "date": "2026-09-26",
-      "level": 3,
-      "tooltip": "5 contributions on September 26th."
+      "level": 0,
+      "tooltip": "No contributions on September 26th."
     },
     {
       "date": "2026-09-27",
-      "level": 1,
-      "tooltip": "1 contribution on September 27th."
+      "level": 0,
+      "tooltip": "No contributions on September 27th."
     },
     {
       "date": "2026-09-28",
-      "level": 1,
-      "tooltip": "2 contributions on September 28th."
+      "level": 0,
+      "tooltip": "No contributions on September 28th."
     },
     {
       "date": "2026-09-29",
-      "level": 1,
-      "tooltip": "1 contribution on September 29th."
+      "level": 0,
+      "tooltip": "No contributions on September 29th."
     },
     {
       "date": "2026-09-30",
-      "level": 2,
-      "tooltip": "3 contributions on September 30th."
+      "level": 0,
+      "tooltip": "No contributions on September 30th."
     },
     {
       "date": "2026-10-01",
-      "level": 1,
-      "tooltip": "2 contributions on October 1st."
+      "level": 0,
+      "tooltip": "No contributions on October 1st."
     },
     {
       "date": "2026-10-02",
@@ -1714,8 +1679,8 @@
     },
     {
       "date": "2026-10-10",
-      "level": 2,
-      "tooltip": "3 contributions on October 10th."
+      "level": 0,
+      "tooltip": "No contributions on October 10th."
     },
     {
       "date": "2026-10-11",
@@ -1831,6 +1796,41 @@
       "date": "2026-11-02",
       "level": 0,
       "tooltip": "No contributions on November 2nd."
+    },
+    {
+      "date": "2026-11-03",
+      "level": 0,
+      "tooltip": "No contributions on November 3rd."
+    },
+    {
+      "date": "2026-11-04",
+      "level": 0,
+      "tooltip": "No contributions on November 4th."
+    },
+    {
+      "date": "2026-11-05",
+      "level": 0,
+      "tooltip": "No contributions on November 5th."
+    },
+    {
+      "date": "2026-11-06",
+      "level": 0,
+      "tooltip": "No contributions on November 6th."
+    },
+    {
+      "date": "2026-11-07",
+      "level": 0,
+      "tooltip": "No contributions on November 7th."
+    },
+    {
+      "date": "2026-11-08",
+      "level": 0,
+      "tooltip": "No contributions on November 8th."
+    },
+    {
+      "date": "2026-11-09",
+      "level": 0,
+      "tooltip": "No contributions on November 9th."
     }
   ]
 }
