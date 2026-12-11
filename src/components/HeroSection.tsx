@@ -4,7 +4,6 @@ import React from "react";
 import { BookOpen } from "lucide-react";
 import { PolaroidPhoto } from "./PolaroidPhoto";
 import { CurrentlyCard } from "./CurrentlyCard";
-import { GlassMusicPlayer } from "./GlassMusicPlayer";
 import { TypewriterHeader } from "./TypewriterHeader";
 
 const HERO_PHRASES = [
@@ -87,10 +86,9 @@ export function HeroSection({
           <PolaroidPhoto />
         </div>
 
-        {/* ── Right 3 Columns: Currently Panel & Glass Music Player ── */}
+        {/* ── Right 3 Columns: Currently Panel ── */}
         <div className="lg:col-span-3 min-w-0 w-full flex flex-col items-center lg:items-end gap-3 pt-3 lg:pt-4">
           <CurrentlyCard />
-          <GlassMusicPlayer />
         </div>
       </div>
     </section>
