@@ -3,41 +3,6 @@
   "totalContributions": 159,
   "days": [
     {
-      "date": "2025-12-21",
-      "level": 0,
-      "tooltip": "No contributions on December 21st."
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "tooltip": "No contributions on December 22nd."
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "tooltip": "No contributions on December 23rd."
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "tooltip": "No contributions on December 24th."
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "tooltip": "No contributions on December 25th."
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "tooltip": "No contributions on December 26th."
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "tooltip": "No contributions on December 27th."
-    },
-    {
       "date": "2025-12-28",
       "level": 0,
       "tooltip": "No contributions on December 28th."
@@ -1831,6 +1796,41 @@
       "date": "2026-12-21",
       "level": 0,
       "tooltip": "No contributions on December 21st."
+    },
+    {
+      "date": "2026-12-22",
+      "level": 0,
+      "tooltip": "No contributions on December 22nd."
+    },
+    {
+      "date": "2026-12-23",
+      "level": 0,
+      "tooltip": "No contributions on December 23rd."
+    },
+    {
+      "date": "2026-12-24",
+      "level": 0,
+      "tooltip": "No contributions on December 24th."
+    },
+    {
+      "date": "2026-12-25",
+      "level": 0,
+      "tooltip": "No contributions on December 25th."
+    },
+    {
+      "date": "2026-12-26",
+      "level": 0,
+      "tooltip": "No contributions on December 26th."
+    },
+    {
+      "date": "2026-12-27",
+      "level": 0,
+      "tooltip": "No contributions on December 27th."
+    },
+    {
+      "date": "2026-12-28",
+      "level": 0,
+      "tooltip": "No contributions on December 28th."
     }
   ]
 }
